@@ -46,7 +46,7 @@ Make sure `settings.json` is correctly set up to point Sass output to `assets/cs
 
 ## 🔗 Links
 
-- **[Live Website](https://lucaf50.github.io/my-first-project/)**
+- **[Live Website](https://lucaf50.github.io/)**
 - [GitHub](https://github.com/lucaf50)
 - [LinkedIn](https://linkedin.com/in/luca-fraticola-528923260/)
 - [Instagram](https://instagram.com/lucafraticola)
