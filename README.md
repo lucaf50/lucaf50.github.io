@@ -12,21 +12,24 @@ This is a responsive and modern portfolio built with:
 - **Bootstrap Icons** for visuals  
 - **EmailJS** (planned or active) for contact form integration
 
-my-first-project/
-├── assets/                  # Contains all the resources
-│   ├── images/              # Images for the site
-│   ├── css/                 # CSS files
-│   ├── scss/                # SCSS files for styling
-│   ├── js/                  # JavaScript files
-│   ├── .vscode/             # settings.json
-│   └── fonts                # Fonts
-├── index.html               # Main page
-├── about.html               # "About" page
-├── cv.html                  # Curriculum Vitae page
-├── contacts.html            # Contact page
-├── .gitignore               # Git ignore file
-└── README.md                # This file
-
+lucaf50.github.io/
+│
+├── .vscode/
+│   └── settings.json
+│
+├── assets/
+│   ├── css/
+│   ├── scss/
+│   ├── js/
+│   ├── images/
+│   └── fonts/
+│
+├── index.html
+├── about.html
+├── cv.html
+├── contacts.html
+├── README.md
+└── .gitignore
 
 📍 Coordinates featured on the homepage:
 > N 44°47'04.2"  
@@ -48,7 +51,7 @@ Make sure `settings.json` is correctly set up to point Sass output to `assets/cs
 
 - **[Live Website](https://lucaf50.github.io/)**
 - [GitHub](https://github.com/lucaf50)
-- [LinkedIn](https://linkedin.com/in/luca-fraticola-528923260/)
+- [LinkedIn](https://linkedin.com/in/luca-fraticola/)
 - [Instagram](https://instagram.com/lucafraticola)
 
 ## 🧑‍🎨 Author
