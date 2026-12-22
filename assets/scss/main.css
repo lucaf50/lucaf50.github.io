@@ -70,9 +70,6 @@ body.dark-theme {
   justify-content: space-around;
   padding-top: 20px;
 }
-.tris {
-  /* Tablet Styles */
-}
 @media only screen and (max-width: 901px) {
   .tris .tris .row {
     display: flex !important;
@@ -488,9 +485,6 @@ h1 {
 .title-container .name-box .name h2 {
   background-color: var(--primary-color);
 }
-.title-container {
-  /* Desktop Styles */
-}
 @media only screen and (min-width: 1060px) {
   .title-container {
     background-image: url("../images/lightorange-desktop.png");
@@ -502,9 +496,6 @@ h1 {
     height: 100%;
     align-items: flex-end;
   }
-}
-.title-container {
-  /* Tablet Styles */
 }
 @media only screen and (min-height: 901px) {
   .title-container {

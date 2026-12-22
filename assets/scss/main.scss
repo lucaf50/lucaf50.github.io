@@ -231,7 +231,7 @@ h1 {
         }
     }
 
-    /* Desktop Styles */
+    
     @media only screen and (min-width: 1060px) {
         background-image: url('../images/lightorange-desktop.png');
         .title-box h2 {
@@ -242,7 +242,7 @@ h1 {
             align-items: flex-end;
         }
     }
-    /* Tablet Styles */
+    
     @media only screen and (min-height: 901px) {
         background-image: url('../images/lightorange-desktop.png');
         .title-box h2 {
