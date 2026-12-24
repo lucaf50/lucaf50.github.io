@@ -248,6 +248,9 @@ section {
 .curriculum ul .date {
   color: var(--detail-color);
 }
+.curriculum .work-experience li + li {
+  margin-top: 24px;
+}
 
 @media only screen and (max-width: 800px) {
   .curriculum {
