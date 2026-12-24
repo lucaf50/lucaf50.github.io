@@ -61,7 +61,6 @@ body.dark-theme {
   flex-wrap: wrap;
   justify-content: center;
   margin: 20px;
-  /* Tablet Styles */
 }
 .tris h2 {
   margin: 100px 0 40px 0;
@@ -249,6 +248,7 @@ section {
 .curriculum ul .date {
   color: var(--detail-color);
 }
+
 @media only screen and (max-width: 800px) {
   .curriculum {
     flex-direction: column;
@@ -263,7 +263,6 @@ section {
     width: 100%;
   }
 }
-
 * {
   box-sizing: border-box;
   margin: 0;
@@ -424,6 +423,61 @@ h1 {
     display: none;
   }
 }
+/* --------------- Language Switch --------------- */
+.header-container .menu .language-switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+.header-container .menu .language-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  position: relative;
+  top: -1px;
+  isolation: isolate;
+  min-width: 46px;
+  height: 30px;
+  padding: 0 12px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  border: none;
+  background: transparent;
+}
+.header-container .menu .language-switch a::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 1px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 20px;
+  background: transparent;
+  z-index: -1;
+  pointer-events: none;
+  transition: background-color 0.2s ease;
+}
+.header-container .menu .language-switch a:hover {
+  color: var(--primary-color);
+  background-color: transparent;
+  transform: none;
+}
+.header-container .menu .language-switch a:hover::before {
+  background-color: var(--secondary-color);
+}
+
+/* Desktop */
+@media (min-width: 801px) {
+  .header-container .menu .language-switch {
+    width: auto;
+    align-self: center;
+    margin-right: 24px;
+  }
+}
 /* --------------- Main content -------------- */
 .title-container {
   display: flex;
@@ -437,8 +491,6 @@ h1 {
   background-position: center;
   background-size: cover;
   margin: 100px 0 10px 0;
-  /* Desktop Styles */
-  /* Tablet Styles */
 }
 .title-container .name-box {
   display: flex;
@@ -571,74 +623,4 @@ h1 {
   .title-container {
     background-image: url("../images/darkorange-desktop.png");
   }
-}/*# sourceMappingURL=main.css.map */
-
-/* --------------- Language Switch --------------- */
-
-.header-container .menu .language-switch {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 100%;
-    margin: 0;
-    padding: 0;
-}
-
-.header-container .menu .language-switch a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-
-    position: relative;
-    top: -1px;
-    isolation: isolate;
-
-    min-width: 46px;
-    height: 30px;
-    padding: 0 12px;
-    margin: 0;
-
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1;
-
-    border: none;
-    background: transparent;
-}
-
-/* Contorno indipendente dal testo */
-.header-container .menu .language-switch a::before {
-    content: "";
-    position: absolute;
-    inset: -1px 0 1px;
-
-    border: 1px solid var(--secondary-color);
-    border-radius: 20px;
-
-    background: transparent;
-    z-index: -1;
-    pointer-events: none;
-
-    transition: background-color 0.2s ease;
-}
-
-/* Hover effect */
-.header-container .menu .language-switch a:hover {
-    color: var(--primary-color);
-    background-color: transparent;
-    transform: none;
-}
-
-.header-container .menu .language-switch a:hover::before {
-    background-color: var(--secondary-color);
-}
-
-/* Desktop */
-@media (min-width: 801px) {
-    .header-container .menu .language-switch {
-        width: auto;
-        align-self: center;
-        margin-right: 24px;
-    }
 }

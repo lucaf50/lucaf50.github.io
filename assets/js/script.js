@@ -1,4 +1,3 @@
-type="text/javascript">
         (function(){
             emailjs.init({
                 publicKey: "W-nSteGhfZxOwArEH",
