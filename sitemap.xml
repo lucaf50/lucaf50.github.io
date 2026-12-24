@@ -4,17 +4,27 @@
     <url>
         <loc>https://lucaf50.github.io/</loc>
     </url>
-
     <url>
         <loc>https://lucaf50.github.io/about.html</loc>
     </url>
-
     <url>
         <loc>https://lucaf50.github.io/cv.html</loc>
     </url>
-
     <url>
         <loc>https://lucaf50.github.io/contacts.html</loc>
+    </url>
+
+    <url>
+        <loc>https://lucaf50.github.io/en/</loc>
+    </url>
+    <url>
+        <loc>https://lucaf50.github.io/en/about.html</loc>
+    </url>
+    <url>
+        <loc>https://lucaf50.github.io/en/cv.html</loc>
+    </url>
+    <url>
+        <loc>https://lucaf50.github.io/en/contacts.html</loc>
     </url>
 
 </urlset>
